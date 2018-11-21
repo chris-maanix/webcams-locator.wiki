@@ -1,0 +1,1 @@
+There will be a more deep description of my webcam locator app. Stay in touch!
